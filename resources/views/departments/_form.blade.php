@@ -1,0 +1,2 @@
+<div class="mb-3"><label class="form-label" for="name">Department name</label><input class="form-control" id="name" name="name" value="{{ old('name', $department->name ?? '') }}" required></div>
+<div class="mb-3"><label class="form-label" for="description">Description</label><textarea class="form-control" id="description" name="description" rows="4">{{ old('description', $department->description ?? '') }}</textarea></div>
